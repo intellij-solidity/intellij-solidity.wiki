@@ -1,6 +1,9 @@
 Welcome to the IntelliJ-Solidity wiki!
 
 ![Screenshot](https://plugins.jetbrains.com/files/9475/screenshot_16849.png)
+Take a look at some [features in detail](https://github.com/intellij-solidity/intellij-solidity/wiki/Features-in-Detail), then [get started](https://github.com/intellij-solidity/intellij-solidity/wiki/Getting-started)
 
-Get started [here](https://github.com/intellij-solidity/intellij-solidity/wiki/Getting-started)
-Take a look at some [features in detail](https://github.com/intellij-solidity/intellij-solidity/wiki/Features-in-Detail)
+Also, don't forget to:
+* [join the community](https://gitter.im/intellij-solidity/intellij-solidity)
+* [spread the word](https://twitter.com/SerCeMan)
+* [report bugs](https://github.com/intellij-solidity/intellij-solidity/issues)
