@@ -7,3 +7,4 @@ Also, don't forget to:
 * [join the community](https://gitter.im/intellij-solidity/intellij-solidity)
 * [spread the word](https://twitter.com/SerCeMan)
 * [report bugs](https://github.com/intellij-solidity/intellij-solidity/issues)
+* [check CI](https://travis-ci.org/intellij-solidity/intellij-solidity)
