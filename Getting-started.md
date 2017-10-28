@@ -1,1 +1,8 @@
+## Pre-Requisites
+You need a version of Jetbrains [IntelliJ IDEA](https://www.jetbrains.com/idea/) installed
+
+## Installation
+see the IntelliJ [documentation](https://www.jetbrains.com/help/idea/installing-updating-and-uninstalling-repository-plugins.html)
+
+## References
 https://plugins.jetbrains.com/plugin/9475-intellij-solidity
