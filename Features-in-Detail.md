@@ -6,10 +6,13 @@ The plugin recognizes *.sol files at the moment. Note that there is still an ong
 
 `CMD+b / CTRL-b` for imports
 
+## Finders / Find usages
+`CMD+f / CTRL-F` for finders menu
+
 ## Syntaxt Highlighting
 ![syntaxt highlighting](https://files.gitter.im/intellij-solidity/intellij-solidity/KX9R/blob)
 
-Syntaxt highlighting is provided for the following:
+Syntax highlighting is provided for the following:
 * imports
 * comments
 * classes
@@ -19,9 +22,6 @@ Syntaxt highlighting is provided for the following:
 ## Code completion
 Press enter when you like to accept the proposal when typing.
 
-## Find Usages
-[...]
-
 ## Code Formatting
 Use blocks and indents to make your code more readable.
 
@@ -30,4 +30,7 @@ Use blocks and indents to make your code more readable.
 * import navigation 
 * goto contract/library/enum action
 
+## Other Features
+* File templates
+* Goto declaration
 
