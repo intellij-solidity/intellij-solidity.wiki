@@ -1,6 +1,8 @@
 ## Pre-Requisites
-You need a version of Jetbrains [IntelliJ IDEA](https://www.jetbrains.com/idea/) installed
-IDEA is available for Windows, MacOS and Linux for download [here](https://www.jetbrains.com/idea/download)
+You need a version of Jetbrains [IntelliJ IDEA](https://www.jetbrains.com/idea/) installed. 
+
+The IDEA IDE is available for Windows, MacOS and Linux for download [here](https://www.jetbrains.com/idea/download).
+
 The Community version is free, open-source.
 
 ## Installation
